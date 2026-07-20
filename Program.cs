@@ -1,3 +1,4 @@
+using Microsoft.EntityFrameworkCore;
 namespace StudentExchange
 {
     public class Program
@@ -5,6 +6,9 @@ namespace StudentExchange
         public static void Main(string[] args)
         {
             var builder = WebApplication.CreateBuilder(args);
+            var connectionString = builder.Configuration.GetConnectionString("StudentExchangeContext") ?? throw new InvalidOperationException("Connection string 'StudentExchangeContext' not found.");
+
+            builder.Services.AddDbContext<StudentExchangeContext>(options => options.UseNpgsql(connectionString));
 
             // Add services to the container.
             builder.Services.AddControllersWithViews();

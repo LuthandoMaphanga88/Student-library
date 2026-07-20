@@ -8,7 +8,7 @@
 
         Double TotalAmount { get; set; }
 
-        int OrderDate { get; set; }
+        DateTime OrderDate { get; set; }
 
         String? Staus {  get; set; }
 

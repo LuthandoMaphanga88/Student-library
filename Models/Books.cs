@@ -17,6 +17,6 @@ namespace StudentLibrary.Models
         string Condition { get; set; }
 
 
-
+        public int PriceId { get; set; }
     }
 }
