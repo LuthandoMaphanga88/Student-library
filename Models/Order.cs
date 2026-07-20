@@ -2,7 +2,7 @@
 {
     public class order
     {
-        int orderID { get; set; }
+        public int orderID { get; set; }
 
         int BookID { get; set; }
 
